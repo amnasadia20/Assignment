@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet version="1.0"
+  xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+  <xsl:template match="/library">
+    <html>
+      <body>
+        <h1>Library Catalogue</h1>
+        <table border="1">
+          <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Publisher</th>
+            <th>Year</th>
+            <th>Availability</th>
+          </tr>
+          <xsl:apply-templates select="book"/>
+        </table>
+      </body>
+    </html>
+  </xsl:template>
+  <xsl:template match="book">
+    <tr>
+      <td><xsl:value-of select="title"/></td>
+      <td><xsl:apply-templates select="author"/></td>
+      <td><xsl:value-of select="publisher"/></td>
+      <td><xsl:value-of select="year"/></td>
+      <td><xsl:value-of select="availability"/></td>
+    </tr>
+  </xsl:template>
+  <xsl:template match="author">
+    <xsl:value-of select="."/>
+    <br/>
+  </xsl:template>
+</xsl:stylesheet>

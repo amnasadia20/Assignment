@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope">
+  <soap:Body>
+    <lib:checkAvailability xmlns:lib="http://library.university.edu/services">
+      <isbn>978-3-16-148410-0</isbn>
+    </lib:checkAvailability>
+  </soap:Body>
+</soap:Envelope>

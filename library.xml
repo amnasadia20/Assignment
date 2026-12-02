@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+  <book isbn="978-3-16-148410-0">
+    <title>Web Application Architecture</title>
+    <author>Leon Shklar</author>
+    <author>Rich Rosen</author>
+    <publisher>Wiley</publisher>
+    <year>2009</year>
+    <availability>Available</availability>
+  </book>
+  <book isbn="978-1-4919-1806-7">
+    <title>Learning PHP, MySQL, JavaScript, CSS &amp; HTML5</title>
+    <author>Robin Nixon</author>
+    <publisher>O'Reilly</publisher>
+    <year>2014</year>
+    <availability>On Loan</availability>
+  </book>
+</library>
